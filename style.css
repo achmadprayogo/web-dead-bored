@@ -1,0 +1,262 @@
+@font-face {
+    font-family: 'Daydreaming';
+    src: url('Daydreaming-Bold.otf.otf') format('opentype');
+    font-weight: bold;
+    font-style: normal;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Daydreaming', sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+    /* Light beige / bone white */
+    background-color: #f4f1ea;
+}
+
+body {
+    background-color: #f4f1ea;
+    width: 100%;
+    min-height: 100vh;
+    overflow-x: hidden;
+    color: #00a859;
+    /* Brand green */
+}
+
+/* Page Layout */
+.poster {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 50px;
+    position: relative;
+    background-color: #f4f1ea;
+}
+
+.main-title {
+    margin-bottom: 20px;
+}
+
+.poster-content {
+    width: 90%;
+    max-width: 1200px;
+    display: flex;
+    justify-content: center;
+    /* Center the pair */
+    gap: 100px;
+    /* Exact distance requested */
+    margin-top: 50px;
+}
+
+.doodle-container {
+    display: flex;
+    justify-content: flex-start;
+
+}
+
+.doodle {
+    width: 40vw;
+    height: auto;
+}
+
+.side-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    text-align: right;
+    padding-right: 50px;
+    padding-top: 100px;
+}
+
+.nav-link {
+    font-family: 'daydreaming', cursive;
+    color: #19694A;
+    text-decoration: none;
+    font-size: 1.5rem;
+    position: relative;
+    padding-bottom: 5px;
+}
+
+.nav-link::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    height: 3px;
+    background-color: #19694A;
+
+}
+
+.nav-link:last-child {
+    transform: translateX(50px);
+    margin-top: 50px;
+    /* Stagger effect */
+}
+
+.nav-link:first-child {
+    transform: translateX(-150px);
+}
+
+.galery,
+.produc {
+    padding: 40px 20px;
+    height: auto;
+    /* Allow content to dictate height */
+    min-height: 738px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.produc {
+    margin-top: 50px;
+    margin-bottom: 300px;
+}
+
+
+.galery-title,
+.produc-title {
+    width: 100%;
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 2rem;
+    color: #19694A;
+}
+
+.item-container {
+    display: flex;
+    flex-wrap: nowrap;
+    /* Keep items in one row */
+    justify-content: center;
+    /* Start from left to support scrolling */
+    gap: 40px;
+    width: 100%;
+    padding: 20px 40px;
+    overflow-x: auto;
+    /* Enable horizontal scroll */
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+
+    /* Hide scrollbar */
+    scrollbar-width: none;
+    /* Firefox */
+    -ms-overflow-style: none;
+    /* IE and Edge */
+}
+
+.item-container::-webkit-scrollbar {
+    display: none;
+    /* Chrome, Safari and Opera */
+}
+
+.logo-text {
+    width: 439px;
+    height: 56px;
+}
+
+.item {
+    flex: 0 0 auto;
+    /* Prevent items from shrinking */
+    scroll-snap-align: center;
+    width: 425px;
+    height: 531px;
+    background-color: #19694A;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.item p {
+    color: white;
+    /* or the creamy white from image */
+    font-family: 'daydreaming', cursive;
+    transform: rotate(-51.3deg);
+    font-size: 8rem;
+    /* larger font size as per image */
+    white-space: nowrap;
+    letter-spacing: -2px;
+}
+
+
+.footer {
+    height: 548px;
+    background-color: #19694A;
+    color: white;
+    padding: 0;
+    /* No global padding, handled by sub-elements */
+    position: relative;
+    overflow: hidden;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    height: 100%;
+    width: 100%;
+}
+
+.footer-left {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    padding: 50px 0 50px 80px;
+    /* Restored original spacing for the left side */
+}
+
+.footer-title {
+    width: 300px;
+    height: auto;
+}
+
+.footer-logo {
+    width: 100%;
+    height: auto;
+}
+
+.footer-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.footer-btn {
+    width: 237px;
+    height: 119px;
+    background-color: transparent;
+    border: 1px solid white;
+    /* thinner line as per image */
+    color: white;
+    border-radius: 50%;
+    font-size: 1.2rem;
+    cursor: pointer;
+    font-family: 'daydreaming', cursive;
+    text-transform: uppercase;
+}
+
+.btn-produc {
+    transform: translateX(120px);
+    /* Stagger effect */
+}
+
+.footer-right {
+    height: 100%;
+    display: block;
+    margin-right: 0px;
+}
+
+.footer-doodle {
+    width: auto;
+    height: 648px;
+    margin-top: -70px;
+    margin-right: -50px;
+}
